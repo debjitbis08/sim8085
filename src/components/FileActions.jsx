@@ -355,9 +355,9 @@ export function FileActions() {
     };
 
     const tryShare = async () => {
-        const { id: userId } = (await fetchUserId()) || { id: null };
+        const { id: userId, tier } = (await fetchUserId()) || { id: null, tier: "FREE" };
 
-        if (store.tier !== "PLUS") {
+        if (tier !== "PLUS") {
             window.dispatchEvent(
                 new CustomEvent("showPlusDialog", {
                     detail: { reason: "shareLink" },
