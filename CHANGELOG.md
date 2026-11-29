@@ -1,3 +1,10 @@
+## [2.25.1](https://github.com/debjitbis08/sim8085/compare/v2.25.0...v2.25.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* Let Plus users create share links ([f3d5aed](https://github.com/debjitbis08/sim8085/commit/f3d5aedeac61a49129957f48e0b7fbee765f3df5))
+
 # [2.25.0](https://github.com/debjitbis08/sim8085/compare/v2.24.3...v2.25.0) (2026-10-11)
 
 
