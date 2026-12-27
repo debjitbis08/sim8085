@@ -36,7 +36,7 @@ Write an 8085 assembly program to add two 8-bit numbers stored in memory. The re
 
         ; Step 2: Perform addition
         ADD B                ; A ← A + B
-        MOV C, 00H           ; Assume no carry
+        MVI C, 00H           ; Assume no carry
         JNC SKIP_CARRY
         INR C                ; If carry, C ← 01H
 SKIP_CARRY:
